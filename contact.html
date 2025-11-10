@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>UMBC IS · Contact (Prototype)</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="container topbar">
+    <div class="brand">
+      <img src="assets/logo.png" width="40" height="40" alt="UMBC IS logo"/>
+      <div>
+        <div class="title">UMBC · Information Systems</div>
+        <div class="subtitle">College of Engineering &amp; Information Technology</div>
+      </div>
+    </div>
+    <nav aria-label="Primary">
+      <a href="index.html" >Home</a>
+      <a href="undergraduate.html" >Undergraduate Program</a>
+      <a href="contact.html" aria-current="page">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+  <main id="main" class="container">
+    <section>
+      <h1>Contact the IS Department</h1>
+      <img src="assets/images/contact.jpg" alt="Contact and support illustration"/>
+      <p>Have questions about the IS major, transfer credits, or advising? Send us a message and we’ll get back to you.</p>
+      <form action="#" method="post" data-validate="true">
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:1rem">
+          <div>
+            <label class="required" for="name">Full name</label>
+            <input id="name" name="name" required autocomplete="name"/>
+          </div>
+          <div>
+            <label class="required" for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email"/>
+          </div>
+        </div>
+        <div class="grid" style="grid-template-columns:1fr 1fr; gap:1rem">
+          <div>
+            <label for="affiliation">Affiliation</label>
+            <select id="affiliation" name="affiliation">
+              <option>Prospective student</option>
+              <option>Current student</option>
+              <option>Parent/Guardian</option>
+              <option>Employer/Partner</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option>Advising</option>
+              <option>Admissions</option>
+              <option>Curriculum</option>
+              <option>Careers</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="required" for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="How can we help?"></textarea>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+        <p class="muted">Prototype only, form does not submit.</p>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="section-title">Visit Us</h2>
+      <div class="card">
+        <p><strong>Address:</strong> 1000 Hilltop Circle, Baltimore, MD 21250</p>
+        <p><strong>Hours:</strong> Mon–Fri, 9am–5pm ET</p>
+        <p><strong>Email:</strong> <a href="mailto:is@umbc.edu">is@umbc.edu</a></p>
+        <p><strong>Phone:</strong> (410) 455‑3206</p>
+      </div>
+    </section>
+  </main>
+  
+<footer class="footer">
+  <div class="container">
+    <div class="grid" style="grid-template-columns:1.2fr .8fr; gap:2rem">
+      <div>
+        <strong>UMBC Information Systems</strong><br/>
+        1000 Hilltop Circle, Baltimore, MD 21250<br/>
+        <a href="https://informationsystems.umbc.edu/" target="_blank" rel="noopener">informationsystems.umbc.edu</a>
+        <p class="muted">This is a student prototype for a class assignment.</p>
+      </div>
+      <div>
+        <div>© <span id="year"></span> UMBC IS · Prototype</div>
+        <div>Built with accessible, responsive HTML/CSS.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
